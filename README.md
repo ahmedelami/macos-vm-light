@@ -100,31 +100,32 @@ Host disk, works if you have space:
 <details>
 <summary>Prompt for Codex or Claude Code</summary>
 
-You can give this to `Codex` or `Claude Code`.
+Paste this into `Codex` or `Claude Code`.
 
 ```text
 Help me set up macOS 26 on this Apple silicon Mac using Viable and Vimy.
 
 Before doing anything:
-1. Check the host hardware and OS first:
+1. Check the host first:
    - macOS version
    - Apple silicon chip
    - total RAM
    - total CPU cores
    - free disk space
 2. Do not start immediately.
-3. First give me:
-   - a short summary of the host
-   - the provider minimums for Viable
+3. First reply with:
+   - a short host summary
+   - the Viable minimums
    - your recommended VM settings for this machine
-4. Ask me for my preferences if I have not already given them:
+4. If I already gave preferences, use them.
+5. If I did not give preferences, recommend a sensible default profile first, then ask whether I want any changes to:
    - save location: host disk or external SSD
    - VM name
    - disk size
    - RAM
    - CPU cores
-5. If I do not care, recommend defaults instead of making me decide everything.
-6. Wait for explicit confirmation from me like "okay good" before starting.
+6. Keep recommendations practical and brief.
+7. Wait for explicit confirmation from me like "okay good" before starting.
 
 Use these Viable minimums:
 - disk: 20 GB minimum
@@ -141,7 +142,7 @@ When I confirm, then:
 1. Install what is missing.
 2. Install Viable and Vimy with Homebrew.
 3. Create the VM as a .vimi bundle.
-4. Make sure the bundle is saved to the storage location I chose.
+4. Save the bundle to the storage location I chose.
 5. Wait for Viable to say "Installation succeeded."
 6. Launch it with Vimy.
 7. Verify the VM reaches the macOS setup screen.
@@ -156,6 +157,7 @@ Troubleshooting / things to watch for:
 - Do not trust a black Vimy window by itself; first confirm Viable actually said "Installation succeeded."
 - If Vimy opens but only shows a black screen, capture the VM window directly and verify whether setup UI ever appears.
 - If publishing docs or screenshots afterward, check for personal info in screenshots before pushing public.
+- If anything fails, tell me exactly which step failed, what you observed, and the next best retry.
 
 Keep updates short and practical while you work.
 ```
